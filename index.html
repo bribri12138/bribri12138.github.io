@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xingzhu Dong’s research portfolio on visual perception, graph comprehension, and sentence processing.">
+  <meta name="theme-color" content="#0d1515">
+  <title>Xingzhu Dong | Perception & Cognition</title>
+  <link rel="icon" type="image/svg+xml" href="assets/portfolio-mark.svg?v=2">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <!--
+    THESIS: Show what changes when the evidence stays the same but its context changes.
+    OWN-WORLD: Blackened glass, mineral white, and sea-glass marks. Lines frame instruments, not decoration.
+    STORY: Perception leads. Chart reading puts it to work. Language tests a parallel question about expectations.
+    FIRST VIEWPORT: The question sits left of a sculpted, cursor-following eye. A dive carries visitors to a compact research index.
+    FORM: A browsable set of research instruments, each paired with a case narrative and documented limits.
+    FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+  -->
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="sitebar">
+    <div class="wrap masthead">
+      <a class="wordmark" href="#top"><img class="mark" src="assets/portfolio-mark.svg" width="32" height="32" alt="">Xingzhu Dong</a>
+      <nav aria-label="Main navigation"><a href="#work">Research</a><a href="#about">About</a></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">Making sense of <em>what we see.</em></h1>
+        <p>I study ensemble processing, data visualization, and sentence processing. My work asks how people form a summary of what they see, draw conclusions from graphs, and revise an interpretation as they read.</p>
+        <a class="action primary" href="#work" data-dive>Explore my research</a>
+      </div>
+      <figure class="optic" aria-hidden="true">
+        <div class="optic-orbits"><i></i><i></i><i></i></div>
+        <div class="optic-layer">
+          <div class="optic-eye">
+            <div class="optic-aperture">
+              <div class="optic-iris"><i class="optic-pupil"></i><i class="optic-glint"></i></div>
+            </div>
+          </div>
+        </div>
+        <canvas id="optic-dust"></canvas>
+      </figure>
+    </section>
+    <div class="dive-layer" aria-hidden="true"></div>
+
+    <section class="work wrap" id="work" tabindex="-1" aria-labelledby="work-title">
+      <div class="section-intro">
+        <h2 id="work-title">Selected research</h2>
+        <p>The same information can lead to different judgments depending on how it is presented, what a person expects, and what they are asked to decide. These studies examine those influences in vision, graph comprehension, and reading.</p>
+      </div>
+      <ol class="work-index">
+        <li><a href="#vision"><span class="index-number">01</span><span><strong>Visual perception</strong><small>Visual Perception and Attention Lab, MIT</small></span><span class="index-topic">Individual and group judgments</span></a></li>
+        <li><a href="#charts"><span class="index-number">02</span><span><strong>Graph comprehension</strong><small>I See What You Mean Lab, Wellesley College</small></span><span class="index-topic">Averages and individual values</span></a></li>
+        <li><a href="#language"><span class="index-number">03</span><span><strong>Language and expectation adaptation</strong><small>Language and Cognition Lab, Wellesley College</small></span><span class="index-topic">Sentence Processing</span></a></li>
+      </ol>
+    </section>
+
+    <article class="case wrap" id="vision" aria-labelledby="vision-title">
+      <aside class="case-rail">
+        <span class="case-number" aria-hidden="true">01</span>
+        <p>Visual Perception and Attention Lab<br>MIT<small class="case-dates">Jan 2025 to Sep 2026</small></p>
+        <nav aria-label="Visual perception sections"><a href="#vision-title">Overview</a><a href="#vision-demo">Demonstrations</a><a href="#vision-method">My role & methods</a><a href="#vision-next">Next question</a></nav>
+      </aside>
+      <div class="case-content">
+        <header class="case-header">
+          <h2 id="vision-title">Perceiving items <em>within a group.</em></h2>
+          <p>People can often estimate the average size of a group of objects without judging each object separately. This ability is known as ensemble perception. At MIT’s Visual Perception and Attention Lab, I worked on three projects examining how individual items shape group summaries and how those summaries influence judgments about individual items.</p>
+        </header>
+
+        <section class="instrument observation" id="vision-demo" aria-labelledby="vision-demo-title">
+          <header class="instrument-header"><h3 id="vision-demo-title">Visual judgment tasks</h3><span class="instrument-tag">Interactive demonstrations</span></header>
+          <div class="film-tabs" role="group" aria-label="Visual perception demonstrations">
+            <button type="button" data-vp="crowd" aria-pressed="true">Part of the Crowd</button>
+            <button type="button" data-vp="repress" aria-pressed="false">Repress</button>
+            <button type="button" data-vp="kits" aria-pressed="false">Ensemble Kits</button>
+          </div>
+          <div class="demo-panel" data-vp-panel="crowd">
+            <p>Choose where the nine lines will appear and whether to judge the middle line or the group average. Keep your eyes on the center of the display, even when the lines appear to the right.</p>
+            <div class="control-row">
+              <div class="segments" role="group" aria-label="Patch location">
+                <button type="button" data-location="center" aria-pressed="true">At the cross</button>
+                <button type="button" data-location="side" aria-pressed="false">To the right</button>
+              </div>
+              <div class="segments" role="group" aria-label="Tilt to judge">
+                <button type="button" data-crowd-task="member" aria-pressed="true">Middle line</button>
+                <button type="button" data-crowd-task="mean" aria-pressed="false">Average tilt</button>
+              </div>
+            </div>
+            <div class="control-row">
+              <div class="segments" role="group" aria-label="Display duration">
+                <button type="button" data-crowd-time="500" aria-pressed="true">500 ms</button>
+                <button type="button" data-crowd-time="open" aria-pressed="false">Untimed</button>
+              </div>
+              <button class="action primary" id="crowd-new" type="button">Show the patch</button>
+            </div>
+            <svg class="diagram trial-stage crowd-stage" id="crowd-stage" viewBox="0 0 540 244" role="img" aria-label="Central fixation cross."></svg>
+            <div class="control-row">
+              <div class="segments" role="group" aria-label="Tilt response">
+                <button type="button" data-tilt="-1" disabled>Leans left</button>
+                <button type="button" data-tilt="1" disabled>Leans right</button>
+              </div>
+            </div>
+            <p class="feedback" id="crowd-feedback" role="status">Select Show the patch to begin.</p>
+          </div>
+
+          <div class="demo-panel" data-vp-panel="repress" hidden>
+            <p>Choose circles or bars. A cue marks one position before or after the set appears. Judge whether the test item matches the size of the circle or the height of the bar at that position. Without a cue, judge whether any item in the set matches. In timed mode, the set appears for 500 ms.</p>
+            <div class="control-row repress-controls">
+              <div class="segments" role="group" aria-label="Timing of the target cue">
+                <button type="button" data-cue="pre" aria-pressed="true">Pre-cue</button><button type="button" data-cue="post" aria-pressed="false">Post-cue</button><button type="button" data-cue="none" aria-pressed="false">No cue</button>
+              </div>
+              <div class="segments" role="group" aria-label="Shape shown in the display">
+                <button type="button" data-shape="circle" aria-pressed="true">Circles</button><button type="button" data-shape="bar" aria-pressed="false">Bars</button>
+              </div>
+            </div>
+            <div class="flash-controls"><button class="action primary" id="flash-start" type="button">Start timed trial</button><label class="check"><input id="flash-unhurried" type="checkbox"> Advance manually</label></div>
+            <p class="flash-phase" id="flash-phase" role="status">Select a cue condition and start the trial.</p>
+            <svg class="diagram trial-stage flash-stage" id="flash-stage" viewBox="0 0 540 310" role="img" aria-label="Fixation cross."></svg>
+            <div class="control-row">
+              <div class="segments" role="group" aria-label="Match response"><button type="button" data-match="true" disabled>Same size</button><button type="button" data-match="false" disabled>Different size</button></div>
+              <button class="quiet" id="flash-advance" type="button" hidden>Continue</button>
+            </div>
+            <p class="feedback" id="flash-feedback" role="status"></p>
+          </div>
+
+          <div class="demo-panel" data-vp-panel="kits" hidden>
+            <p>Determine whether a set of six discs has changed in size, color, or arrangement. Compare the reference and test sets side by side, or view them in sequence to make the comparison from memory.</p>
+            <div class="control-row">
+              <div class="segments" role="group" aria-label="Kind of change">
+                <button type="button" data-kit="size" aria-pressed="true">Size</button><button type="button" data-kit="color" aria-pressed="false">Color</button><button type="button" data-kit="position" aria-pressed="false">Position</button>
+              </div>
+              <button class="quiet" id="kit-new" type="button">New trial</button>
+            </div>
+            <div class="segments kit-view" role="group" aria-label="How to compare the kits">
+              <button type="button" data-kit-view="compare" aria-pressed="true">Side by side</button>
+              <button type="button" data-kit-view="memory" aria-pressed="false">From memory</button>
+              <button class="action primary" id="kit-reveal" type="button" hidden>Show test set</button>
+            </div>
+            <div class="kit-pair">
+              <figure><figcaption>Reference set</figcaption><svg id="kit-reference" class="diagram trial-stage" viewBox="0 0 252 160" role="img" aria-label="Reference set of six discs in a rectangular grid."></svg></figure>
+              <figure><figcaption>Test set</figcaption><svg id="kit-test" class="diagram trial-stage" viewBox="0 0 252 160" role="img" aria-label="Test set in the same rectangular grid."></svg></figure>
+            </div>
+            <div id="kit-scale">
+              <label class="range-label" for="kit-strength">Amount of change <output id="kit-strength-value" for="kit-strength">Medium</output></label>
+              <input class="kit-range" id="kit-strength" type="range" min="1" max="3" step="1" value="2" aria-valuetext="Medium">
+            </div>
+            <div class="segments answer-row" role="group" aria-label="Change judgment"><button type="button" data-kit-answer="false">No change</button><button type="button" data-kit-answer="true">Change detected</button></div>
+            <p class="feedback" id="kit-feedback" role="status">Did the test set change?</p>
+            <p class="kit-score" id="kit-score">Correct responses: 0 / 0</p>
+          </div>
+          <noscript><p class="no-script">The demonstrations require JavaScript. The study descriptions below are available without it.</p></noscript>
+          <footer class="instrument-note">These demonstrations do not track gaze or save responses. In the Repress experiment, participants compared sizes rather than reporting a numerical diameter. Any measurements shown in the demo feedback are for illustration.</footer>
+        </section>
+
+        <section class="case-reading" id="vision-method" aria-labelledby="vision-method-title">
+          <h3 id="vision-method-title">My role & methods</h3>
+          <div class="study-notes">
+            <details open><summary>Part of the Crowd <span>Peripheral vision</span></summary>
+              <div class="method-layout"><div>
+                <p><strong>Research question.</strong> Does the tilt of an individual line influence judgments of the group average when that line is difficult to judge on its own?</p>
+                <p><strong>Design.</strong> Participants kept their eyes on the center of the screen while nine lines appeared either at the center or off to the side, in peripheral vision. In separate tasks, they judged whether the middle line or the average orientation of all nine lines tilted left or right of vertical. The middle line’s tilt varied across six levels. If participants looked away from the center, the trial stopped and was repeated at the end of the block.</p>
+                <p><strong>My role.</strong> I ran eye-tracking sessions, calibrated and troubleshot the tracker, and monitored whether participants kept looking at the center when the lines appeared off to the side. I checked data quality and used Excel and JASP to examine how responses varied by viewing location and by whether participants judged one line or the group.</p>
+              </div><figure class="method-plate" data-depth><img src="assets/portfolio-crowd-method.svg" width="420" height="240" alt="A nine-line patch shown at fixation and to the right of a fixed cross." loading="lazy"><figcaption>The same task under central and peripheral viewing.</figcaption></figure></div>
+            </details>
+            <details><summary>Repress <span>Cue timing and memory</span></summary>
+              <div class="method-layout"><div>
+                <p><strong>Research question.</strong> Does the average size of nearby objects bias judgments of an individual object’s size? Does that bias depend on when the target is identified or what participants are asked to judge?</p>
+                <p><strong>Design.</strong> The designated circle was the same size across displays; the surrounding circles varied in size. A cue identified the target’s location before or after the display. In separate tasks, participants reported either a size match or whether the test circle was larger or smaller than the target. Without a cue, the question changed: had that size appeared anywhere in the set?</p>
+                <p><strong>My role.</strong> I reviewed literature on attention, conducted pilot sessions, and helped refine the trial instructions. With the research group, I discussed the no-cue condition and helped develop two scenarios for testing how people verify a value: fictional startup valuations shown as circles and precinct vote counts shown as bars.</p>
+              </div><figure class="method-plate" data-depth><img src="assets/portfolio-repress-method.svg" width="420" height="240" alt="A trial sequence in which the first cue identifies a position before the nine-item display. A neutral cue and a test item follow." loading="lazy"><figcaption>Example trial with the target position marked before the display.</figcaption></figure></div>
+            </details>
+            <details><summary>Ensemble Kits <span>Learning and change detection</span></summary>
+              <div class="method-layout"><div>
+                <p><strong>Research question.</strong> Does training to detect changes in size or color improve performance on another judgment about a remembered set?</p>
+                <p><strong>Design.</strong> Participants learned a fixed set of twelve patterned circles and completed a test before and after training. In the size and color conditions, the amount of change was adjusted during training. In the comparison condition, only the positions changed; the sizes and colors remained the same. Comparing the training conditions requires accounting for differences in task difficulty.</p>
+                <p><strong>My role.</strong> I ran pilot sessions from the initial test through training and retest. I followed standardized instructions for each condition, supported participants as they learned their assigned kit and completed the change-detection tasks, and debriefed them after testing.</p>
+              </div><figure class="method-plate" data-depth><img src="assets/portfolio-kits-method.svg" width="420" height="240" alt="Two rectangular kits with the same discs but two positions exchanged." loading="lazy"><figcaption>A position change leaves the set’s sizes and colors unchanged.</figcaption></figure></div>
+            </details>
+          </div>
+          <nav class="source-list" aria-label="Visual perception background literature"><a href="https://doi.org/10.1038/89532">Parkes et al. (2001), orientation pooling in crowding</a><a href="https://doi.org/10.3758/s13414-024-02963-x">Choi &amp; Golomb (2024), context and individual size judgments</a></nav>
+        </section>
+
+        <section class="case-next" id="vision-next"><h3>Next question</h3><p>Does visual context change the remembered size of an object, or how people use that memory when answering a question? I would compare responses to different prompts while keeping the objects and their arrangement fixed.</p></section>
+      </div>
+    </article>
+
+    <article class="case wrap" id="charts" aria-labelledby="charts-title">
+      <aside class="case-rail">
+        <span class="case-number" aria-hidden="true">02</span>
+        <p>I See What You Mean Lab<br>Wellesley College<small class="case-dates">Since Sep 2026</small></p>
+        <nav aria-label="Graph comprehension sections"><a href="#charts-title">Overview</a><a href="#charts-demo">Demonstration</a><a href="#charts-method">My role & methods</a><a href="#charts-next">Next question</a></nav>
+      </aside>
+      <div class="case-content">
+        <header class="case-header">
+          <h2 id="charts-title">Interpreting averages <em>in graphs.</em></h2>
+          <p>A mean summarizes a set of values; it does not show what each value was. In Wellesley College’s I See What You Mean Lab, I study how viewers locate averages in different graph formats and what they infer about the individual values those averages represent.</p>
+        </header>
+
+        <section class="instrument chart-instrument" id="charts-demo" aria-labelledby="charts-demo-title">
+          <header class="instrument-header"><h3 id="charts-demo-title">One dataset, two views</h3><span class="instrument-tag">Example data</span></header>
+          <p>Use either graph to estimate the average or the longest practice time. Both formats use the same set of sessions, but they show different information.</p>
+          <div class="control-row">
+            <div class="segments" role="group" aria-label="Graph format"><button type="button" data-chart="dots" aria-pressed="true">Sina plot</button><button type="button" data-chart="mean" aria-pressed="false">Mean only</button></div>
+            <div class="segments" role="group" aria-label="Value to estimate"><button type="button" data-chart-task="max" aria-pressed="true">Maximum</button><button type="button" data-chart-task="average" aria-pressed="false">Mean</button></div>
+          </div>
+          <figure class="chart-figure">
+            <svg id="chart-stage" class="diagram" viewBox="0 0 420 330" role="img" aria-label="Vertical Sina plot of synthetic practice times."></svg>
+            <figcaption id="chart-caption">Each dot is one session. Its vertical position shows the duration. Wider areas indicate a greater concentration of sessions.</figcaption>
+          </figure>
+          <div class="chart-response">
+            <label class="range-label" for="chart-estimate"><span id="chart-question">What is the longest practice time?</span><output id="chart-value" for="chart-estimate">45 min</output></label>
+            <input id="chart-estimate" type="range" min="0" max="100" value="45" step="1" aria-valuetext="45 minutes">
+            <div class="control-row">
+              <button class="action primary" id="chart-submit" type="button">Check estimate</button>
+              <button class="quiet" id="chart-insufficient" type="button">Cannot determine</button>
+            </div>
+          </div>
+          <p class="feedback" id="chart-feedback" role="status">Use the slider to estimate a value, or select Cannot determine.</p>
+          <footer class="instrument-note">The practice times are fictional. This exercise illustrates a question from the research rather than reproducing a lab task.</footer>
+        </section>
+
+        <section class="case-reading" id="charts-method" aria-labelledby="charts-method-title">
+          <h3 id="charts-method-title">My role & methods</h3>
+          <div class="study-notes">
+            <details open><summary>Average Blindness and Ensemble Acuity</summary>
+              <p>The lab compares where viewers place the average in bar graphs, line graphs, and graphs that show individual observations. I reviewed research on ensemble perception and analyzed the Drag Responses Onto Plots (DRoP) task and its data. In that task, viewers indicate the average directly on a graph.</p>
+            </details>
+            <details open><summary>Max and Mean Judgments</summary>
+              <p>A viewer may read the height of an average bar correctly but mistake it for the highest value in the dataset. I compared how studies measured this error, reviewed subsequent research, and contributed to a manuscript in preparation.</p>
+              <p>I proposed collecting both estimates from the same viewer and asking for a written explanation. This would help distinguish a misunderstanding of the mean from a difference in how the viewer interpreted the prompt.</p>
+            </details>
+          </div>
+          <nav class="source-list" aria-label="Graph comprehension background literature"><a href="https://bradylab.ucsd.edu/pdfs/WangKernsBradyWilmer2025.pdf">Wang et al. (2025), locating averages in different graph formats</a><a href="https://doi.org/10.1167/jov.21.12.17">Kerns &amp; Wilmer (2021), the bar-tip limit error</a></nav>
+        </section>
+
+        <section class="case-next" id="charts-next"><h3>Next question</h3><p>Why do reported rates of the Bar-Tip Limit Error—mistaking a plotted average for the highest possible value—vary across graph formats and tasks? Using the same data, I would compare drawing individual values with entering numerical estimates and test whether the error rate changes when the data are presented abstractly or concretely. The goal is to distinguish what viewers understand about an average from how they express that understanding in a particular task.</p></section>
+      </div>
+    </article>
+
+    <article class="case wrap" id="language" aria-labelledby="language-title">
+      <aside class="case-rail">
+        <span class="case-number" aria-hidden="true">03</span>
+        <p>Language and Cognition Lab<br>Wellesley College<small class="case-dates">Since Sep 2026</small></p>
+        <nav aria-label="Language and expectation adaptation sections"><a href="#language-title">Overview</a><a href="#language-demo">Demonstration</a><a href="#language-method">My role & methods</a><a href="#language-next">Next question</a></nav>
+      </aside>
+      <div class="case-content">
+        <header class="case-header">
+          <h2 id="language-title">Adapting to <em>sentence structure.</em></h2>
+          <p>Readers begin interpreting a sentence before they reach its end. With Wednesday Bushong at Wellesley, I study whether recent exposure to an uncommon grammatical structure changes how readers process a more familiar alternative.</p>
+        </header>
+
+        <section class="instrument language-instrument" id="language-demo" aria-labelledby="language-demo-title">
+          <header class="instrument-header"><h3 id="language-demo-title">Two interpretations of one opening</h3><span class="instrument-tag">Illustrative exercise</span></header>
+          <p>Choose a set and read its three examples. Both sets end with the same unfinished sentence. Select the continuation that best matches your initial interpretation.</p>
+          <div class="segments" role="group" aria-label="Set of example sentences">
+            <button type="button" data-context="mixed" aria-pressed="true">Mixed structures</button><button type="button" data-context="repeated" aria-pressed="false">Repeated structure</button>
+          </div>
+          <div class="sentence-stage">
+            <span class="sentence-stage-label" id="sentence-step">Example 1 of 3</span>
+            <p class="sentence" id="sentence-text" aria-live="polite">The photographer guided the visitor to the entrance.</p>
+          </div>
+          <div class="control-row language-actions">
+            <button type="button" class="action primary" id="sentence-next">Next example</button>
+            <button type="button" class="quiet" id="sentence-reset">Restart examples</button>
+          </div>
+          <div id="sentence-choices" class="sentence-choices" role="group" aria-label="Expected endings" hidden>
+            <button type="button" data-ending="main">… the runner to the bench.</button><button type="button" data-ending="relative">… by the coach thanked the team.</button>
+          </div>
+          <p class="feedback" id="sentence-feedback" role="status"></p>
+          <footer class="instrument-note">Both continuations are grammatical. This exercise illustrates ambiguity; it does not measure reading time or a change in expectations.</footer>
+        </section>
+
+        <section class="case-reading" id="language-method" aria-labelledby="language-method-title">
+          <h3 id="language-method-title">My role & methods</h3>
+          <p>The project revisits research by Fine and colleagues on adaptation to sentence structure. One distinction is between becoming more familiar with an uncommon structure and changing expectations about the more common alternative. Those are separate explanations the study is designed to examine.</p>
+          <p>I reviewed prior studies to compare those explanations and inform follow-up designs. I also program experiments in FindingFive, assist with eye-tracking data collection, and develop statistical analysis workflows in R.</p>
+          <nav class="source-list" aria-label="Sentence comprehension background literature"><a href="https://doi.org/10.1371/journal.pone.0077661">Fine et al. (2013), adaptation during sentence comprehension</a></nav>
+        </section>
+
+        <section class="case-next" id="language-next"><h3>Next question</h3><p>How does the surrounding text influence readers’ interpretations of an ambiguous sentence? I would place the same sentence in passages modeled on a newspaper article, an academic paper, and a policy document and compare how readers interpret it in each context.</p></section>
+      </div>
+    </article>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About <em>my research.</em></h2>
+      <div>
+        <p>I study cognitive science and philosophy at Wellesley College. I am interested in how people combine new evidence with prior knowledge, and in designing experiments that distinguish what people perceive from how they decide what to report.</p>
+        <p>This research can also inform the design of graphs and interfaces that make evidence easier to evaluate. A display should help people see the overall pattern and verify individual values before drawing a conclusion.</p>
+        <a class="contact-address" id="contact" href="mailto:xd101@wellesley.edu">xd101@wellesley.edu</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><a class="wordmark" href="#top"><img class="mark" src="assets/portfolio-mark.svg" width="32" height="32" alt="">Xingzhu Dong</a><p>Cognitive science and philosophy<br>Wellesley College</p></div>
+      <nav aria-label="Research index"><h2>Research index</h2><a href="#vision">Visual perception</a><a href="#charts">Graph comprehension</a><a href="#language">Language and expectation adaptation</a></nav>
+      <nav aria-label="More information"><h2>More</h2><a href="#about">About</a><a href="#contact">Contact</a><a href="#top">Back to top</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
