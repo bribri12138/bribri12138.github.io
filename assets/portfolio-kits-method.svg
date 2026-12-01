@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240">
+  <rect width="420" height="240" fill="#11201e"/>
+  <path d="M19 52h176v135H19zM225 52h176v135H225z" fill="#142825" stroke="#517268"/>
+  <defs><g id="shared">
+    <circle cx="106" cy="93" r="16" fill="#86a8b4"/><circle cx="158" cy="93" r="13" fill="#42736f"/>
+    <circle cx="55" cy="145" r="18" fill="#c2dbce"/><circle cx="106" cy="145" r="11" fill="#a2cabc"/>
+  </g></defs>
+  <use href="#shared"/><use href="#shared" x="206"/>
+  <circle cx="55" cy="93" r="13" fill="#83c9b5"/><circle cx="158" cy="145" r="17" fill="#5b8294"/>
+  <circle cx="261" cy="93" r="17" fill="#5b8294"/><circle cx="364" cy="145" r="13" fill="#83c9b5"/>
+  <circle cx="261" cy="93" r="23" fill="none" stroke="#91dbca" stroke-dasharray="2 4"/><circle cx="364" cy="145" r="19" fill="none" stroke="#91dbca" stroke-dasharray="2 4"/>
+  <g fill="#c4ddd3" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">
+    <text x="107" y="216">Fixed reference</text><text x="313" y="216">Same discs, two slots swapped</text>
+  </g>
+</svg>

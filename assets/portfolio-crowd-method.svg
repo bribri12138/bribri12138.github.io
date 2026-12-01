@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240">
+  <rect width="420" height="240" fill="#11201e"/>
+  <path d="M20 45h175v145H20zM225 45h175v145H225z" fill="#d1d9cf"/>
+  <defs><g id="patch" stroke="#425952" stroke-width="3.1" stroke-linecap="round">
+    <path d="m-33-43 6 15m24-15 6 15m24-15 6 15M-33-8l6 15m54-15 6 15M-33 27l6 15m24-15 6 15m24-15 6 15"/>
+    <path d="m4-8-8 16" stroke="#276d5c"/>
+  </g></defs>
+  <use href="#patch" x="107" y="117"/><use href="#patch" x="349" y="117"/>
+  <path d="M247 117h16m-8-8v16" stroke="#25463f" stroke-width="2"/>
+  <path d="M266 117h31" stroke="#59746b" stroke-width="1" stroke-dasharray="3 4"/>
+  <g fill="#c4ddd3" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">
+    <text x="107" y="216">At fixation</text><text x="313" y="216">In the periphery</text>
+  </g>
+</svg>
